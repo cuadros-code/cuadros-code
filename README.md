@@ -1,8 +1,8 @@
 # Hi, I'm Kevin 👋
 
-📍 **Colombia** | 🤖 **Frontend**
+📍 **Colombia** | 🖥️ **Frontend**
 
-![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=typescript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -12,9 +12,9 @@
 
 ## Current Projects
 
-- ⏳ **[Pomodoro Daily]([https://openclaw.ai](https://pomodoro-daily.vercel.app/))** - the task manager
-
+- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - the task manager
+  
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/-Kevin_Cuadros-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/steipete)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://www.linkedin.com/in/kevin-david-cuadros/)
+[![LinkedIn](https://img.shields.io/badge/-Kevin_Cuadros-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-david-cuadros/)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/cuadros-code)
