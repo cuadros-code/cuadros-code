@@ -12,7 +12,7 @@
 
 ## Current Projects
 
-- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - the task manager
+- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
   
 ## Connect
 
