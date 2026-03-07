@@ -13,6 +13,10 @@
 ## Current Projects
 
 - ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
+
+## Experience
+
+I have more than 4 years of experience as a Frontend Developer, building web and mobile applications using modern technologies such as Angular, React, and React Native. I have worked on developing scalable user interfaces, improving user experience, and implementing efficient architectures across different projects.
   
 ## Connect
 
