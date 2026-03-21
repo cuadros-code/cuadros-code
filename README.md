@@ -13,7 +13,7 @@
 ## Current Projects
 
 - ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
-- ⏳ **[Revisor.io]((https://revisorapp.vercel.app/))** - Is a web application that helps industrial companies take full control of their machinery maintenance. 
+- ⏳ **[Revisor.io](https://revisorapp.vercel.app/)** - Is a web application that helps industrial companies take full control of their machinery maintenance. 
 
 ## Experience
 
