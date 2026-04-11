@@ -12,8 +12,10 @@
 
 ## Current Projects
 
-- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
 - 🚦 **[Revisor.io](https://revisorapp.vercel.app/)** - Is a web application that helps industrial companies take full control of their machinery maintenance. 
+- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
+- 🖍️ **[Contrast Color](https://checker-color-contrast.netlify.app/)** - A website to help people find the best color contrast for their websites improving the accessibility of the web.
+
 
 ## Experience
 
