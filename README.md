@@ -13,7 +13,7 @@
 ## Current Projects
 
 - 🚦 **[Revisor.io](https://revisorapp.vercel.app/)** - Is a web application that helps industrial companies take full control of their machinery maintenance. 
-- ⏳ **[Pomodoro Daily](https://pomodoro-daily.vercel.app/)** - A simple task manager to organize daily tasks and boost productivity.
+- ⏳ **[Job Fit](cuadros-code.github.io/job-fit/)** - Find remote jobs and rank them by how well they fit you. JobFit pulls listings from four job boards, scores each one against your resume and the roles you want, and helps you track where you applied.
 - 🖍️ **[Contrast Color](https://checker-color-contrast.netlify.app/)** - A website to help people find the best color contrast for their websites improving the accessibility of the web.
 
 
