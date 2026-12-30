@@ -14,7 +14,8 @@
 
 - 🚦 **[Revisor.io](https://revisorapp.vercel.app/)** - Is a web application that helps industrial companies take full control of their machinery maintenance. 
 - ⏳ **[Job Fit](https://cuadros-code.github.io/job-fit/)** - Find remote jobs and rank them by how well they fit you. JobFit pulls listings from four job boards, scores each one against your resume and the roles you want, and helps you track where you applied.
-- 🖍️ **[oldtab-panel](https://github.com/cuadros-code/oldtab-panel)** - Turn an old Android tablet (4.2+) into a live touch panel for your Mac. Rust bridge + a tiny native app.
+- 🖍️ **[Oldtab Panel](https://github.com/cuadros-code/oldtab-panel)** - Turn an old Android tablet (4.2+) into a live touch panel for your Mac. Rust bridge + a tiny native app.
+- 💰 **[Best Bank](https://cuanto-ahorro.vercel.app/)** - A comparison tool for CDTs (certificates of deposit), credit cards, and personal loans in Colombia, using data from the Financial Superintendence of Colombia (SFC) and banks' fee schedules.
 
 ## Experience
 
